@@ -32,10 +32,8 @@ To get a local copy up and running, follow these simple steps.
 
 **2. Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/diary_app.git
+   git clone https://github.com/aya-hamoudeh1/Diary-App
    ```
-   *(Don't forget to change `your-username` to your actual GitHub username)*
-
 **3. Navigate to the project directory:**
    ```bash
    cd diary_app
